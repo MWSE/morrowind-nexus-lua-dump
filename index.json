@@ -5196,19 +5196,6 @@
             "indexed_timestamp": 1748139687
         },
         {
-            "mod_id": 49075,
-            "name": "OAAB Grazelands",
-            "author": "Melchior Dahrk",
-            "files": [
-                {
-                    "file_id": 1000049942,
-                    "name": "OAAB Grazelands-49075-2-2-1-1738285378.7z",
-                    "version": "2.2.1"
-                }
-            ],
-            "indexed_timestamp": 1739057654
-        },
-        {
             "mod_id": 49076,
             "name": "Talking Trains Speechcraft",
             "author": "GOOGLEPOX",
@@ -5303,19 +5290,6 @@
                 }
             ],
             "indexed_timestamp": 1656630990
-        },
-        {
-            "mod_id": 49110,
-            "name": "Argonian Diversity - Naga Breed",
-            "author": "Various",
-            "files": [
-                {
-                    "file_id": 1000052355,
-                    "name": "Naga Breed-49110-1-3-1746189996.rar",
-                    "version": "1.3"
-                }
-            ],
-            "indexed_timestamp": 1746294778
         },
         {
             "mod_id": 49119,
@@ -5955,19 +5929,6 @@
                 }
             ],
             "indexed_timestamp": 1656631143
-        },
-        {
-            "mod_id": 49654,
-            "name": "Character Sound Overhaul",
-            "author": "Anumaril21",
-            "files": [
-                {
-                    "file_id": 1000064622,
-                    "name": "Character Sound Overhaul-49654-2-5-1779751879.zip",
-                    "version": "2.5"
-                }
-            ],
-            "indexed_timestamp": 1780408170
         },
         {
             "mod_id": 49657,
@@ -7007,24 +6968,6 @@
             "indexed_timestamp": 1773356279
         },
         {
-            "mod_id": 50101,
-            "name": "Argonian Anatomy",
-            "author": "C3pa - QwertyQuit - HedgeHog12",
-            "files": [
-                {
-                    "file_id": 1000059708,
-                    "name": "Argonian Anatomy for MWSE-50101-1-5-1767441907.rar",
-                    "version": "1.5"
-                },
-                {
-                    "file_id": 1000059714,
-                    "name": "Experimental fix for Live Free-50101-experimental-v1-1767462429.7z",
-                    "version": "experimental-v1"
-                }
-            ],
-            "indexed_timestamp": 1768610151
-        },
-        {
             "mod_id": 50108,
             "name": "Ashfall - Dwemer Rebirth compat",
             "author": "isNaN",
@@ -7788,19 +7731,6 @@
                 }
             ],
             "indexed_timestamp": 1656631085
-        },
-        {
-            "mod_id": 50629,
-            "name": "Morrowind_Rebirth_RU",
-            "author": "ZWolol",
-            "files": [
-                {
-                    "file_id": 1000065330,
-                    "name": "RU_OAAB Tel Mora v4.1.2b-50629-4-1-2b-1780712605.7z",
-                    "version": "4.1.2b"
-                }
-            ],
-            "indexed_timestamp": 1782736416
         },
         {
             "mod_id": 50674,
@@ -11801,19 +11731,6 @@
             "indexed_timestamp": 1675832033
         },
         {
-            "mod_id": 52301,
-            "name": "The Search for the White Wave",
-            "author": "Melchior Dahrk",
-            "files": [
-                {
-                    "file_id": 1000059751,
-                    "name": "The Search for the White Wave-52301-1-5-1767573328.7z",
-                    "version": "1.5"
-                }
-            ],
-            "indexed_timestamp": 1768610063
-        },
-        {
             "mod_id": 52322,
             "name": "Designed for Whom",
             "author": "C89C",
@@ -13094,19 +13011,6 @@
             "indexed_timestamp": 1739057685
         },
         {
-            "mod_id": 52957,
-            "name": "Unnamed Isle",
-            "author": "superliuk",
-            "files": [
-                {
-                    "file_id": 1000051793,
-                    "name": "Icon for SSQN-52957-1-1744045566.zip",
-                    "version": "1"
-                }
-            ],
-            "indexed_timestamp": 1744315026
-        },
-        {
             "mod_id": 52962,
             "name": "Key Scroller",
             "author": "Merlord",
@@ -14092,19 +13996,6 @@
             "indexed_timestamp": 1699292906
         },
         {
-            "mod_id": 53637,
-            "name": "Red Mountain Tremors OpenMW",
-            "author": "AbbaddoN33 and Demanufacturer87",
-            "files": [
-                {
-                    "file_id": 1000057092,
-                    "name": "Red Mountain Tremors 2.0 - OpenMW-53637-2-0-1758854091.zip",
-                    "version": "2.0"
-                }
-            ],
-            "indexed_timestamp": 1760044459
-        },
-        {
             "mod_id": 53647,
             "name": "Level Up Messages for Kirbonated Character Progression",
             "author": "KirbonatedBeverage-QuidProQuo-GaStuSage-ffann1998",
@@ -15084,24 +14975,6 @@
             "indexed_timestamp": 1780408709
         },
         {
-            "mod_id": 54140,
-            "name": "Rank Up - Advancement Notifications 2",
-            "author": "awakemon",
-            "files": [
-                {
-                    "file_id": 1000043041,
-                    "name": "Rank Up - Interop Example-54140-2-2-1-1708532579.zip",
-                    "version": "2.2.1"
-                },
-                {
-                    "file_id": 1000044790,
-                    "name": "Rank Up - Advancement Notifications-54140-2-3-1-1715717896.zip",
-                    "version": "2.3.1"
-                }
-            ],
-            "indexed_timestamp": 1716989029
-        },
-        {
             "mod_id": 54142,
             "name": "Gentler Racemenu",
             "author": "Clavernever",
@@ -15846,19 +15719,6 @@
             "indexed_timestamp": 1718576793
         },
         {
-            "mod_id": 54500,
-            "name": "Flight Animated for OpenMW",
-            "author": "taitechnic",
-            "files": [
-                {
-                    "file_id": 1000055952,
-                    "name": "Flight Animated for OpenMW-54500-0-71-1755212201.zip",
-                    "version": "0.71"
-                }
-            ],
-            "indexed_timestamp": 1756125440
-        },
-        {
             "mod_id": 54502,
             "name": "Security Enhanced Russian Translation",
             "author": "OperatorJack",
@@ -16114,19 +15974,6 @@
                 }
             ],
             "indexed_timestamp": 1715321303
-        },
-        {
-            "mod_id": 54585,
-            "name": "OpenMW Animated Pickup and Sneak to Steal",
-            "author": "taitechnic",
-            "files": [
-                {
-                    "file_id": 1000064835,
-                    "name": "OpenMW Animated Pickup and Shop Around-54585-1-29a-1780005523.zip",
-                    "version": "1.29a"
-                }
-            ],
-            "indexed_timestamp": 1780408713
         },
         {
             "mod_id": 54587,
@@ -18651,19 +18498,6 @@
             "indexed_timestamp": 1735444882
         },
         {
-            "mod_id": 55623,
-            "name": "OpenMW Visible Rings",
-            "author": "taitechnic",
-            "files": [
-                {
-                    "file_id": 1000053450,
-                    "name": "OpenMW Visible Rings-55623-1-07a-1748036233.zip",
-                    "version": "1.07a"
-                }
-            ],
-            "indexed_timestamp": 1764136253
-        },
-        {
             "mod_id": 55629,
             "name": "Trainers Rebalanced and Unlocked",
             "author": "korootz",
@@ -19507,34 +19341,6 @@
                 }
             ],
             "indexed_timestamp": 1742169105
-        },
-        {
-            "mod_id": 56176,
-            "name": "Various Mods and Patches",
-            "author": "borok",
-            "files": [
-                {
-                    "file_id": 1000055605,
-                    "name": "DynamicAmbientVisualEffectsMagicalLigthsPatch-56176-1-1754108264.7z",
-                    "version": "1"
-                },
-                {
-                    "file_id": 1000060647,
-                    "name": "healthy-wildlife-openmw-lua-56176-1-1-1770886091.7z",
-                    "version": "1.1"
-                },
-                {
-                    "file_id": 1000061688,
-                    "name": "daedra_use_bound_equipment_vfx_patch-56176-1-1-1773642016.7z",
-                    "version": "1.1"
-                },
-                {
-                    "file_id": 1000062855,
-                    "name": "indoril_and_her_hand_armor_privileges_patch-56176-1-0-1776703186.7z",
-                    "version": "1.0"
-                }
-            ],
-            "indexed_timestamp": 1793614409
         },
         {
             "mod_id": 56179,
@@ -20799,19 +20605,6 @@
             "indexed_timestamp": 1749758472
         },
         {
-            "mod_id": 56796,
-            "name": "Predator and Prey",
-            "author": "syanide23",
-            "files": [
-                {
-                    "file_id": 1000053797,
-                    "name": "Predator and Prey-56796-1-0-0-1748562541.zip",
-                    "version": "1.0.0"
-                }
-            ],
-            "indexed_timestamp": 1749758449
-        },
-        {
             "mod_id": 56797,
             "name": "Zerkish SkillTracker (For OpenMW)",
             "author": "Zerkish",
@@ -21277,32 +21070,6 @@
             "indexed_timestamp": 1776033561
         },
         {
-            "mod_id": 57068,
-            "name": "(OpenMW 0.49) Disenchanting",
-            "author": "OwnlyMe",
-            "files": [
-                {
-                    "file_id": 1000063704,
-                    "name": "Disenchanting-57068-4-5-1778075588.zip",
-                    "version": "4.5"
-                }
-            ],
-            "indexed_timestamp": 1780408829
-        },
-        {
-            "mod_id": 57073,
-            "name": "(OpenMW 0.49) Worthless soulgems",
-            "author": "OwnlyMe and SVNR and RavenRST",
-            "files": [
-                {
-                    "file_id": 1000056612,
-                    "name": "worthless soulgems-57073-1-3-1757089478.zip",
-                    "version": "1.3"
-                }
-            ],
-            "indexed_timestamp": 1757812162
-        },
-        {
             "mod_id": 57077,
             "name": "QuickStack",
             "author": "petward",
@@ -21353,19 +21120,6 @@
                 }
             ],
             "indexed_timestamp": 1751920584
-        },
-        {
-            "mod_id": 57096,
-            "name": "(OpenMW 0.49) TakeAll Hotkey",
-            "author": "Ownlyme",
-            "files": [
-                {
-                    "file_id": 1000055048,
-                    "name": "TakeAll-57096-2-1-1751953555.zip",
-                    "version": "2.1"
-                }
-            ],
-            "indexed_timestamp": 1753811583
         },
         {
             "mod_id": 57101,
@@ -21699,24 +21453,6 @@
             "indexed_timestamp": 1756125148
         },
         {
-            "mod_id": 57247,
-            "name": "(OpenMW) Crafting Framework",
-            "author": "OwnlyMe and LHyacinth",
-            "files": [
-                {
-                    "file_id": 1000064163,
-                    "name": "ImmersiveSmithing (DEMO)-57247-1-1778915741.zip",
-                    "version": "1"
-                },
-                {
-                    "file_id": 1000064724,
-                    "name": "Crafting Framework-57247-5-0-1779866460.zip",
-                    "version": "5.0"
-                }
-            ],
-            "indexed_timestamp": 1780408831
-        },
-        {
             "mod_id": 57248,
             "name": "(OpenMW) Simply Crafting",
             "author": "OwnlyMe and LHyacinthus",
@@ -21850,32 +21586,6 @@
                 }
             ],
             "indexed_timestamp": 1760044572
-        },
-        {
-            "mod_id": 57285,
-            "name": "Quest Guider Lite (OpenMW)",
-            "author": "Diject",
-            "files": [
-                {
-                    "file_id": 1000063837,
-                    "name": "Quest Data base_game-57285-7-2-1778323663.zip",
-                    "version": "8.2"
-                }
-            ],
-            "indexed_timestamp": 1793614401
-        },
-        {
-            "mod_id": 57286,
-            "name": "proximityTool (OpenMW)",
-            "author": "Diject",
-            "files": [
-                {
-                    "file_id": 1000056221,
-                    "name": "Simple Exit Detector-57286-1-0-0-1755793818.zip",
-                    "version": "1.0.0"
-                }
-            ],
-            "indexed_timestamp": 1788217751
         },
         {
             "mod_id": 57288,
@@ -22281,29 +21991,6 @@
             "indexed_timestamp": 1760044235
         },
         {
-            "mod_id": 57495,
-            "name": "Dubious patches and miscellany",
-            "author": "DubiousNPC",
-            "files": [
-                {
-                    "file_id": 1000057876,
-                    "name": "Simple Cooking - Devilish Needs-57495-1-2-1761223732.7z",
-                    "version": "1.2"
-                },
-                {
-                    "file_id": 1000059048,
-                    "name": "Pack Some Snacks - thirsty edition-57495-1-0-1765159991.7z",
-                    "version": "1.0"
-                },
-                {
-                    "file_id": 1000061255,
-                    "name": "DontDropYourSkooma - Service Refusal expansion-57495-1-1-1772546250.7z",
-                    "version": "1.1"
-                }
-            ],
-            "indexed_timestamp": 1790297616
-        },
-        {
             "mod_id": 57499,
             "name": "Auto Light Drop v1.2 - OpenMW",
             "author": "skrow42",
@@ -22354,19 +22041,6 @@
                 }
             ],
             "indexed_timestamp": 1762287837
-        },
-        {
-            "mod_id": 57526,
-            "name": "Sun's Dusk - Primary Needs and Wellness",
-            "author": "ownlyme and lhyacinth",
-            "files": [
-                {
-                    "file_id": 1000065569,
-                    "name": "Sun's Dusk Survival and Needs-57526-1-9-8-1781145114.zip",
-                    "version": "1.9.8"
-                }
-            ],
-            "indexed_timestamp": 1782736344
         },
         {
             "mod_id": 57530,
@@ -22558,24 +22232,6 @@
                 }
             ],
             "indexed_timestamp": 1760044292
-        },
-        {
-            "mod_id": 57582,
-            "name": "just want to run (openmv)",
-            "author": "bbee",
-            "files": [
-                {
-                    "file_id": 1000057454,
-                    "name": "alt run-57582-1-0-1759799265.rar",
-                    "version": "1.0"
-                },
-                {
-                    "file_id": 1000057478,
-                    "name": "alt run toggle version-57582-1-0-1759879509.rar",
-                    "version": "1.0"
-                }
-            ],
-            "indexed_timestamp": 1760044278
         },
         {
             "mod_id": 57585,
@@ -23248,19 +22904,6 @@
             "indexed_timestamp": 1768610306
         },
         {
-            "mod_id": 57875,
-            "name": "MUSE Music Expansion - Temple",
-            "author": "Scipio",
-            "files": [
-                {
-                    "file_id": 1000059238,
-                    "name": "MUSE Expansion - Temple (S3maphore patch)-57875-1-0-1765782088.zip",
-                    "version": "1.0"
-                }
-            ],
-            "indexed_timestamp": 1766226226
-        },
-        {
             "mod_id": 57877,
             "name": "(OpenMW) Quickstart Unchained",
             "author": "OwnlyMW",
@@ -23313,19 +22956,6 @@
             "indexed_timestamp": 1766226251
         },
         {
-            "mod_id": 57929,
-            "name": "Tiniest Storage",
-            "author": "Tinumbra1",
-            "files": [
-                {
-                    "file_id": 1000063070,
-                    "name": "Hidden Refuges-57929-1-0-1777206845.zip",
-                    "version": "1.0"
-                }
-            ],
-            "indexed_timestamp": 1793613909
-        },
-        {
             "mod_id": 57941,
             "name": "Devilish Dress Undress Hotkey (OpenMW)",
             "author": "DetailDevil",
@@ -23350,19 +22980,6 @@
                 }
             ],
             "indexed_timestamp": 1768609911
-        },
-        {
-            "mod_id": 57957,
-            "name": "Alchemy Tiered Player Potions (MWSE)",
-            "author": "Cerckat meds taker gym goer skill learner",
-            "files": [
-                {
-                    "file_id": 1000059378,
-                    "name": "Alchemy Tiered Player Potions (MWSE)-57957-1-25-1766280115.7z",
-                    "version": "1.25"
-                }
-            ],
-            "indexed_timestamp": 1768609886
         },
         {
             "mod_id": 57960,
@@ -23415,19 +23032,6 @@
                 }
             ],
             "indexed_timestamp": 1768609892
-        },
-        {
-            "mod_id": 57996,
-            "name": "The Garden of Dreams Russian Translation",
-            "author": "Pirate",
-            "files": [
-                {
-                    "file_id": 1000063999,
-                    "name": "The Garden of Dreams Russian Translation-57996-1-4-2-1778585530.7z",
-                    "version": "1.4.2"
-                }
-            ],
-            "indexed_timestamp": 1780408841
         },
         {
             "mod_id": 58005,
@@ -23871,19 +23475,6 @@
             "indexed_timestamp": 1770819455
         },
         {
-            "mod_id": 58126,
-            "name": "Best I Can Do",
-            "author": "Erin",
-            "files": [
-                {
-                    "file_id": 1000060218,
-                    "name": "Best I Can Do-58126-1-1-0-1769283854.zip",
-                    "version": "1.1.0"
-                }
-            ],
-            "indexed_timestamp": 1770819473
-        },
-        {
             "mod_id": 58128,
             "name": "Calloused Fists (OpenMW)",
             "author": "anendlesspit",
@@ -24237,34 +23828,6 @@
             "indexed_timestamp": 1773355967
         },
         {
-            "mod_id": 58227,
-            "name": "A Fox's Den of Mods and Patches",
-            "author": "Foxunder",
-            "files": [
-                {
-                    "file_id": 1000061086,
-                    "name": "Remove Negative Lights-58227-1-0-1772184920.7z",
-                    "version": "1.0"
-                },
-                {
-                    "file_id": 1000061318,
-                    "name": "No Witness - No Bounty Patch-58227-1-0-1772727763.7z",
-                    "version": "1.0"
-                },
-                {
-                    "file_id": 1000063134,
-                    "name": "PureMultiMark Patch-58227-1-0-1-1777299070.7z",
-                    "version": "1.0.1"
-                },
-                {
-                    "file_id": 1000063135,
-                    "name": "Talking Trains Speechcraft Patch-58227-1-0-1-1777299440.7z",
-                    "version": "1.0.1"
-                }
-            ],
-            "indexed_timestamp": 1793614472
-        },
-        {
             "mod_id": 58231,
             "name": "Continuo - A Gameplay Overhaul (OpenMW)",
             "author": "sch2266",
@@ -24536,19 +24099,6 @@
                 }
             ],
             "indexed_timestamp": 1773356057
-        },
-        {
-            "mod_id": 58333,
-            "name": "Reading is Good (OpenMW)",
-            "author": "lhyacinth",
-            "files": [
-                {
-                    "file_id": 1000062243,
-                    "name": "Reading is Good-58333-1-2-1775056810.zip",
-                    "version": "1.2"
-                }
-            ],
-            "indexed_timestamp": 1776033724
         },
         {
             "mod_id": 58336,
@@ -25011,19 +24561,6 @@
                 }
             ],
             "indexed_timestamp": 1780408408
-        },
-        {
-            "mod_id": 58553,
-            "name": "(OpenMW) Night Patrol",
-            "author": "Foxunder",
-            "files": [
-                {
-                    "file_id": 1000062561,
-                    "name": "Night Patrol-58553-1-2-2-1775891400.7z",
-                    "version": "1.2.2"
-                }
-            ],
-            "indexed_timestamp": 1793614571
         },
         {
             "mod_id": 58555,
@@ -25574,19 +25111,6 @@
             "indexed_timestamp": 1778022087
         },
         {
-            "mod_id": 58810,
-            "name": "Bound Staff (OpenMW 0.51)",
-            "author": "SpacemanXD",
-            "files": [
-                {
-                    "file_id": 1000063624,
-                    "name": "Bound Staff-58810-1-0-2-1777951269.7z",
-                    "version": "1.0.2"
-                }
-            ],
-            "indexed_timestamp": 1778022090
-        },
-        {
             "mod_id": 58816,
             "name": "Rain Sheltering",
             "author": "Villarios",
@@ -25790,19 +25314,6 @@
                 }
             ],
             "indexed_timestamp": 1780408722
-        },
-        {
-            "mod_id": 58869,
-            "name": "Teleportation Magic (OpenMW 0.51)",
-            "author": "lhyacinth and ownlyme",
-            "files": [
-                {
-                    "file_id": 1000063674,
-                    "name": "Teleportation Magic-58869-1-1-1778025875.zip",
-                    "version": "1.1"
-                }
-            ],
-            "indexed_timestamp": 1780408728
         },
         {
             "mod_id": 58870,
@@ -26036,19 +25547,6 @@
             "indexed_timestamp": 1780408048
         },
         {
-            "mod_id": 58942,
-            "name": "(OpenMW) Bastard",
-            "author": "Foxunder",
-            "files": [
-                {
-                    "file_id": 1000063866,
-                    "name": "Bastard-58942-1-0-1-1778365861.7z",
-                    "version": "1.0.1"
-                }
-            ],
-            "indexed_timestamp": 1780408049
-        },
-        {
             "mod_id": 58944,
             "name": "Ben's Skill-Independent Level-Up Multipliers (MWSE)",
             "author": "BigBenJumanji",
@@ -26277,19 +25775,6 @@
                 }
             ],
             "indexed_timestamp": 1780408098
-        },
-        {
-            "mod_id": 59011,
-            "name": "Jewelcrafting (OpenMW 0.51)",
-            "author": "lhyacinth",
-            "files": [
-                {
-                    "file_id": 1000064159,
-                    "name": "Jewelcrafting-59011-1-0-1778894612.zip",
-                    "version": "1.0"
-                }
-            ],
-            "indexed_timestamp": 1780408105
         },
         {
             "mod_id": 59013,
@@ -26829,19 +26314,6 @@
             "indexed_timestamp": 1780409105
         },
         {
-            "mod_id": 59155,
-            "name": "Can't Touch This - Combat Miss Feedback (OpenMW)",
-            "author": "MrArrean and Dubiousnpc",
-            "files": [
-                {
-                    "file_id": 1000065344,
-                    "name": "CantTouchThis-59155-1-0-3-1780751622.zip",
-                    "version": "1.0.3"
-                }
-            ],
-            "indexed_timestamp": 1782736516
-        },
-        {
             "mod_id": 59173,
             "name": "Evening Star - Faiths of Morrowind (OpenMW 0.51)",
             "author": "lhyacinth ownlyme moonless",
@@ -26910,19 +26382,6 @@
                 }
             ],
             "indexed_timestamp": 1782735659
-        },
-        {
-            "mod_id": 59245,
-            "name": "(OpenMW) LUA Unleashed - Discord Rich Presence - Improved Performance - Unlocked Sandbox",
-            "author": "ownlyme",
-            "files": [
-                {
-                    "file_id": 1000065395,
-                    "name": "DiscordRPC-59245-1-1780839320.zip",
-                    "version": "1"
-                }
-            ],
-            "indexed_timestamp": 1782735669
         },
         {
             "mod_id": 59250,
@@ -27021,7 +26480,7 @@
             "indexed_timestamp": 1782735708
         }
     ],
-    "last_scan_for_added_mods_timestamp": 1793612736,
-    "last_scan_for_updated_mods_timestamp": 1793613797,
-    "highest_validated_mod_id": 60849
+    "last_scan_for_added_mods_timestamp": 1796125186,
+    "last_scan_for_updated_mods_timestamp": 1796125502,
+    "highest_validated_mod_id": 61100
 }
